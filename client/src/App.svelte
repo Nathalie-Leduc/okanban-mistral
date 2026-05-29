@@ -118,7 +118,7 @@
             Add List
           </button>
           
-          <ModalForm title="Ajouter une liste" modalId={`add-list`} msg="">
+          <ModalForm title="Ajouter une liste" modalId="add-list" msg="">
             <div class="flex flex-col gap-2">
               <form onsubmit={addList}>
                 <input

@@ -70,7 +70,7 @@
     </ul>
   </div>
 </div>
-<ModalForm title="Inscription" modalId={`register`} msg="">
+<ModalForm title="Inscription" modalId="register" msg="">
   <div class="flex flex-col gap-2">
     <form onsubmit={register}>
       <div class="flex flex-col gap-2">
@@ -102,7 +102,7 @@
     </form>
   </div>
 </ModalForm>
-<ModalForm title="Connexion" modalId={`login`} msg="">
+<ModalForm title="Connexion" modalId="login" msg="">
   <div class="flex flex-col gap-2">
     <form onsubmit={login}>
       <div class="flex flex-col gap-2">
